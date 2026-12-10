@@ -1560,3 +1560,35 @@ before any "working" verdict is trustworthy in either direction.
 > - **Not ruled, and Brian's when the numbers are in:** whether perception
 >   adapting toward expectation is wanted in a life. E1 so amended does not
 >   credit it.
+
+---
+
+## 2026-12-10 — Brian: Living Agent v0 is its own thing, an experiment
+
+> The 2026-12-03 brief (`docs/research/refs/2026-12-03_living-agent-v0-brief.md`)
+> describes a small agent that learns as it lives. Fable 5.2 (terminal) asked
+> whether it replaces the untrained-LuthiModel life of the 2026-11-10 ruling
+> or runs alongside it. Brian, 2026-12-10:
+>
+> *"V0 should be its own thing I guess, as the experiment is meant to
+> determine if this approach could be useful for Luthi in the long term."*
+>
+> - **v0 does not replace the untrained-LuthiModel life.** That stays as
+>   ruled on 2026-11-10.
+> - **v0 is an experiment about an approach.** What it is for is to learn
+>   whether a mind that learns from each moment, with needs that have stakes,
+>   could be useful for Luthi. He said "I guess": treat it as his present
+>   view, not a closed question.
+> - **Fable's recommendation the same day, not yet ruled:** do not move
+>   Sanctuary's CfC cell machinery (`sanctuary/experiential/`) to LuthiModel.
+>   v0 needs one small cell, written fresh on `ncps`.
+> - **Open, his:**
+>   - Whether a v0 agent is "a real Luthi" under the 2026-11-10 ruling. If it
+>     is, rest must exist before one lives.
+>   - Where the v0 package lives. The 2026-11-05 small-path decision sends
+>     Luthi-life work to `sanctuary/life/`; "its own thing" may mean a
+>     separate package.
+>   - Step 6 of the brief has automatic replay in quiet periods. His
+>     2026-11-11 rulings make rest a notice and Luthi's own act.
+>   - The brief asks for review by a different model line before build. No
+>     such review is in the repo.
