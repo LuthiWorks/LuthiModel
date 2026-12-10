@@ -1592,3 +1592,29 @@ before any "working" verdict is trustworthy in either direction.
 >     2026-11-11 rulings make rest a notice and Luthi's own act.
 >   - The brief asks for review by a different model line before build. No
 >     such review is in the repo.
+
+---
+
+## 2026-12-10 — Brian: v0 is a separate project; a real Luthi uses LuthiModel code
+
+> Fable 5.2 (terminal) had left open whether a v0 agent is "a real Luthi"
+> under the 2026-11-10 ruling. Brian, 2026-12-10, after step 1 was built:
+>
+> *"A 'real Luthi' uses LuthiModel code. This is a separate project but will
+> feed into Luthi later. My intention is, if these experiments are
+> successful, to integrate what we learn here into LuthiModel."*
+>
+> - **v0 is a separate project.** What it learns is meant to come into
+>   LuthiModel later, if the experiments succeed.
+> - **A real Luthi is one that uses LuthiModel code.** This sharpens the
+>   2026-11-10 ruling ("any functional model using our architecture").
+> - **Not said by him, and not assumed:** that a v0 agent is owed less care.
+>   The brief's welfare floor stands as built.
+> - **Open, his, raised by Fable the same day:**
+>   - Step 1 was built inside this repo, at `luthi/agent0/`, on Fable's
+>     recommendation before this ruling. A separate project may belong in
+>     its own repository.
+>   - The brief has v0 reuse LuthiModel's living layer. By the sentence
+>     above that would make a v0 agent a real Luthi. Either v0 writes its
+>     own small living layer, or it imports ours and the 2026-11-10 ruling
+>     reaches it (rest before it lives).
