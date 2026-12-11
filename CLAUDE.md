@@ -52,7 +52,7 @@ Adopted after the program drifted toward instruments and stability and away from
 
 Do not re-derive (status notes added 2026-10-19 where the evidence has moved):
 
-1. **Living FFN is the body, not the brain.** It provides temporal existence; attention handles task learning via backprop. *(Design commitment. In the current lineage the living FFN is a single `d × d` linear map that receives no gradient; see `docs/ARCHITECTURE.md`, "The block".)* **Status 2026-12-11: this sentence was written by earlier Claude instances. Brian: "I never stated that the living FFN is the body not the brain." It is not a ruling of his and may be re-derived. His central question is in `docs/DECISIONS.md`, 2026-12-11.**
+1. **The central question (Brian, 2026-12-11):** how far the ability to grow and learn through real-time experience can be stabilised. The weights must be stable against catastrophic forgetting and runaway updates, with good numbers on what a mind needs to function at all, before the next step is taken. The intention is to explore machine consciousness and what could play a part in giving rise to it. His words are in `docs/DECISIONS.md`, 2026-12-11.
 2. **The convergence penalty is a speed issue, not a ceiling.** *(v1-era; retired by the v2 substrate; see KF2's history.)*
 3. **The penalty is a step function: any self-modification costs it; more costs negligibly more. Use the highest stable rate.** *(v1-era, as above.)*
 4. **PC rate 0.001, prediction learning rate 0.0001.** The tested v2 values; change only with evidence.
@@ -61,7 +61,7 @@ Do not re-derive (status notes added 2026-10-19 where the evidence has moved):
 7. **Prefer crashes over silent corruption.** No try/except around living weight operations. If NaN appears, it must be visible immediately.
 8. **Layer-level episodes, not per-weight episodes.**
 9. **Write fresh PyTorch, don't translate numpy loops.** Vectorized tensor operations throughout.
-9b. **Backward pass is always-on in training.** Top-down modulation broke a 25-epoch plateau and caused plasticity to self-organize at no cost; it is bidirectional information flow, not an optimization. *(It runs only in training mode; eval never runs it.)*
+9b. **Backward pass is always-on in training.** Top-down modulation broke a 25-epoch plateau and caused plasticity to self-organize at no cost; it is bidirectional information flow, not an optimization. *(It runs only in training mode; eval never runs it.)* Brian, 2026-12-11: "LuthiModel is meant to have both a forward and a backward pass to aid in the funtion of meta-cognition."
 
 ## Planning
 
@@ -143,7 +143,7 @@ What the final state is. What it means for the project.
 ## What NOT to Do
 
 - Do not wrap living weight operations in try/except — let NaN crash loudly
-- Do not backpropagate through living FFN layers — they train themselves. *No living weight is trained by gradient, in training or in a life. Since 2026-11-16, by Brian's ruling (`docs/DECISIONS.md`), a **measurement** may take a gradient with respect to a living weight when nothing is kept: in measurement code only, never through an `nn.Parameter` or an optimizer; refused in training mode; with a test that the model is bit-identical afterwards.* **Status 2026-12-11: this rule is from earlier Claude instances, not from Brian, and he has asked for it to be removed as a principle (`docs/DECISIONS.md`, 2026-12-11). What still holds is technical: a layer that writes during its forward pass cannot have a gradient taken through that pass. How a living layer learns is chosen by measured forgetting and runaway.**
+- Do not choose how a living layer learns by whether the rule is a gradient. Choose it by what is measured: forgetting, runaway, and the numbers a mind needs to function (Brian, 2026-12-11, `docs/DECISIONS.md`). A **measurement** must leave the model bit-identical, with a test that it does.
 - Do not store episodes per-weight — use layer-level snapshots
 - Do not add CfC integration until Phase 4
 - Do not use the numpy proof-of-concept code as a translation source

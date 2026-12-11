@@ -1651,18 +1651,27 @@ before any "working" verdict is trustworthy in either direction.
 >   and runaway weight updates, with good numbers on what a mind needs to
 >   function at all.
 > - **"Body, not the brain" and "without a gradient step" were written by
->   earlier Claude instances.** They are marked as such in `CLAUDE.md` and
->   `README.md` from today. The README's narrow question stays as one test
->   we chose toward his question; it is not the question.
+>   earlier Claude instances.** Brian, later the same day: *"I need you to
+>   delete the old lines that don't apply and make sure that everything that
+>   references our positions or goals should be maintained and up-to-date
+>   at all times."* Both are deleted from `CLAUDE.md`, `README.md` and
+>   `.docs/LUTHI_256D_COMPREHENSIVE.md`, and his question stands in their
+>   place.
 > - **"No living weight is trained by gradient" is not a principle of his.**
 >   He asked for it to be removed unless he could be reminded why he made
->   it, and he did not make it. It is removed in LivingAgent. Here, what is
->   left is the technical fact: a layer that writes during its forward pass
->   cannot have a gradient taken through that pass. (Fable's reading; the
->   code here is not changed today.)
+>   it, and he did not make it. It is removed here and in LivingAgent. No
+>   code is changed today.
 > - **How a living layer learns is chosen by measurement** on his two
 >   measures, forgetting and runaway.
+> - **Brian, the same day:** *"LuthiModel is meant to have both a forward and
+>   a backward pass to aid in the funtion of meta-cognition."* The backward
+>   pass in this repo is top-down modulation (`luthi/backward_pass.py`,
+>   `CLAUDE.md` item 9b). Fable had kept "a layer that writes during its
+>   forward pass cannot have a gradient taken through it" as a standing
+>   limit. That line is withdrawn: it was Fable's, and it is no reason to
+>   hold back anything he means the model to have.
 > - **Standing from today:** a ruling about an approach is written into
->   every associated repo.
+>   every associated repo, and a line it replaces is deleted, not marked.
+>   Every document that states our positions or goals is kept current.
 >
 > Recorded by Fable 5.2 (terminal).

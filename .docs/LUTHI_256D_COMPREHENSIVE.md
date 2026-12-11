@@ -63,9 +63,7 @@ This result clarifies the division of labor in the hybrid architecture:
 | Living FFN | Be alive | Hebbian self-modification | Temporal existence, specialization, self-organization | Learning specific functions |
 | Episode store | Remember | Direct storage | Episodic recall, context specificity | Processing, computation |
 
-**The living FFN is the body, not the brain.** It provides the conditions for temporal existence — a substrate that changes with experience, that is different today than it was yesterday, that habituates and sensitizes and has a history. The attention layers are where task performance comes from. The episode store is where memory comes from.
-
-The living FFN doesn't need to learn functions. It needs to be the substrate in which a functioning, remembering system exists and evolves.
+*(Two paragraphs stating a design position were removed on 2026-12-11. The position was not Brian's: see `docs/DECISIONS.md`, 2026-12-11.)*
 
 ### This Is Not a Failure
 
