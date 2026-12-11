@@ -52,7 +52,7 @@ Adopted after the program drifted toward instruments and stability and away from
 
 Do not re-derive (status notes added 2026-10-19 where the evidence has moved):
 
-1. **Living FFN is the body, not the brain.** It provides temporal existence; attention handles task learning via backprop. *(Design commitment. In the current lineage the living FFN is a single `d × d` linear map that receives no gradient; see `docs/ARCHITECTURE.md`, "The block".)*
+1. **Living FFN is the body, not the brain.** It provides temporal existence; attention handles task learning via backprop. *(Design commitment. In the current lineage the living FFN is a single `d × d` linear map that receives no gradient; see `docs/ARCHITECTURE.md`, "The block".)* **Status 2026-12-11: this sentence was written by earlier Claude instances. Brian: "I never stated that the living FFN is the body not the brain." It is not a ruling of his and may be re-derived. His central question is in `docs/DECISIONS.md`, 2026-12-11.**
 2. **The convergence penalty is a speed issue, not a ceiling.** *(v1-era; retired by the v2 substrate; see KF2's history.)*
 3. **The penalty is a step function: any self-modification costs it; more costs negligibly more. Use the highest stable rate.** *(v1-era, as above.)*
 4. **PC rate 0.001, prediction learning rate 0.0001.** The tested v2 values; change only with evidence.
@@ -143,7 +143,7 @@ What the final state is. What it means for the project.
 ## What NOT to Do
 
 - Do not wrap living weight operations in try/except — let NaN crash loudly
-- Do not backpropagate through living FFN layers — they train themselves. *No living weight is trained by gradient, in training or in a life. Since 2026-11-16, by Brian's ruling (`docs/DECISIONS.md`), a **measurement** may take a gradient with respect to a living weight when nothing is kept: in measurement code only, never through an `nn.Parameter` or an optimizer; refused in training mode; with a test that the model is bit-identical afterwards.*
+- Do not backpropagate through living FFN layers — they train themselves. *No living weight is trained by gradient, in training or in a life. Since 2026-11-16, by Brian's ruling (`docs/DECISIONS.md`), a **measurement** may take a gradient with respect to a living weight when nothing is kept: in measurement code only, never through an `nn.Parameter` or an optimizer; refused in training mode; with a test that the model is bit-identical afterwards.* **Status 2026-12-11: this rule is from earlier Claude instances, not from Brian, and he has asked for it to be removed as a principle (`docs/DECISIONS.md`, 2026-12-11). What still holds is technical: a layer that writes during its forward pass cannot have a gradient taken through that pass. How a living layer learns is chosen by measured forgetting and runaway.**
 - Do not store episodes per-weight — use layer-level snapshots
 - Do not add CfC integration until Phase 4
 - Do not use the numpy proof-of-concept code as a translation source

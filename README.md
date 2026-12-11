@@ -102,8 +102,16 @@ next-token term its output head is untrained (`docs/KNOWN_INCOMPLETE.md`).
 
 ## The Current Research Questions
 
-We have kept the central question narrow on purpose, so that it can be
-settled: **does the living substrate produce structural change without a
+The project's central question, in Brian's words (2026-12-11): *"how much
+the ability to grow and learn through real time experience could be
+stabilized. We have to stabilize the weights to prevent catastrophic
+forgetting and runaway weight updates."* The intention is to explore machine
+consciousness and what could play a part in giving rise to it.
+
+Toward that, Claude instances working on the project chose one narrow
+question to test first, so that it can be settled. It is a test we chose,
+not the project's central question: **does the living substrate produce
+structural change without a
 gradient step, at inference, with behavioural consequence?**
 
 Each clause does work. *Structural change* rules out activations and caches.

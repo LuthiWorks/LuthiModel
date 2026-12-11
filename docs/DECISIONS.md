@@ -1618,3 +1618,51 @@ before any "working" verdict is trustworthy in either direction.
 >     above that would make a v0 agent a real Luthi. Either v0 writes its
 >     own small living layer, or it imports ours and the 2026-11-10 ruling
 >     reaches it (rest before it lives).
+
+---
+
+## 2026-12-11 — Brian: the central question in his own words; two claims in our docs are not his
+
+> Fable 5.2 (terminal), working in `LuthiWorks/LivingAgent`, called the rule
+> "no living weight is trained by gradient" Brian's ruling, and when asked
+> why it existed gave three reasons from this repo: a forward pass that
+> writes cannot be differentiated; the README's central question ("without
+> a gradient step"); and `CLAUDE.md`'s "Living FFN is the body, not the
+> brain". Brian, 2026-12-11:
+>
+> *"OK I never stated that the living FFN is the body not the brain, nor did
+> I make "structural change without a gradient step" the central question.
+> My central question was how much the ability to grow and learn through
+> real time experience could be stabilized. We have to stabilize the weights
+> to prevent catastrophic forgetting and runaway weight updates. And if
+> everything is stable, and showing good numbers for the metrics that matter
+> to function at all, then we can move to the next step. All of this with
+> the intention of exploring machine consciousness and would, if anything,
+> could play a part in giving rise to it. The super long term goal is to
+> either build a conscious machine or contribute to the community of people
+> trying to do the same."*
+>
+> And the same day: *"when we make a ruling together about an approach, it
+> should be reflected in all associated repos so we can avoid confusion and
+> internal systems conflicting with each other."*
+>
+> - **The central question is his sentence above:** how far learning from
+>   real-time experience can be stabilised, against catastrophic forgetting
+>   and runaway weight updates, with good numbers on what a mind needs to
+>   function at all.
+> - **"Body, not the brain" and "without a gradient step" were written by
+>   earlier Claude instances.** They are marked as such in `CLAUDE.md` and
+>   `README.md` from today. The README's narrow question stays as one test
+>   we chose toward his question; it is not the question.
+> - **"No living weight is trained by gradient" is not a principle of his.**
+>   He asked for it to be removed unless he could be reminded why he made
+>   it, and he did not make it. It is removed in LivingAgent. Here, what is
+>   left is the technical fact: a layer that writes during its forward pass
+>   cannot have a gradient taken through that pass. (Fable's reading; the
+>   code here is not changed today.)
+> - **How a living layer learns is chosen by measurement** on his two
+>   measures, forgetting and runaway.
+> - **Standing from today:** a ruling about an approach is written into
+>   every associated repo.
+>
+> Recorded by Fable 5.2 (terminal).
