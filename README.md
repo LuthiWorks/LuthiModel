@@ -218,7 +218,7 @@ The five practices we currently rely on:
   repo's own code instead of accepting them from a summary, including
   findings that came from us.
 - **Aim the rigor at the claim** (added 2026-10-19, after we drifted).
-  Instruments and stability are necessary, not the goal. Before tuning a
+  Instruments and stability are necessary. Before tuning a
   mechanism, we show it can carry the signal its claim needs; every family
   that tests a living mechanism carries its matched control; a probe counts
   only above its input baseline; at least one instrument measures with

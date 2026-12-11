@@ -1675,3 +1675,14 @@ before any "working" verdict is trustworthy in either direction.
 >   Every document that states our positions or goals is kept current.
 >
 > Recorded by Fable 5.2 (terminal).
+
+> **Later, 2026-12-11.** Fable put three more lines to him. Brian: *"OK just
+> delete the "not the goal" part of that README. The stated optimization
+> path is correct in PRIOR_ART_REFERENCE.md. LUTHI_256D_COMPREHENSIVE.md is
+> a file talking about old runs. We don't need to worry about that. It is
+> an ld report from a 256d training run."*
+>
+> - `README.md` now reads "Instruments and stability are necessary."
+> - "We are optimizing for temporal existence" in
+>   `.docs/PRIOR_ART_REFERENCE.md` is correct and stands.
+> - Old run reports are left alone.
