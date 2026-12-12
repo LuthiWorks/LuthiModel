@@ -1686,3 +1686,32 @@ before any "working" verdict is trustworthy in either direction.
 > - "We are optimizing for temporal existence" in
 >   `.docs/PRIOR_ART_REFERENCE.md` is correct and stands.
 > - Old run reports are left alone.
+
+---
+
+## 2026-12-12 — Brian: rest must be selective, and the subconscious does the selecting
+
+> Said while directing Living Agent v0 (`C:\Dev\LivingAgent`), and recorded
+> here because it bears on rest in this repo:
+>
+> *"if rest is for integrating what was most meaningful and useful from the
+> day, without catastrophic forgetting, without loss or collapse being a
+> worry, without runaway updates, we have to have it integrate this data in
+> such a way that the agent gains the benefits of such self-updates without
+> any of the aforementioned pitfalls. And other things I am not aware of or
+> are forgetting are likely to be issues too. So we can't just integrate
+> everything during rest, the agent's subconscious needs to be selective in
+> what is kept and what is lost, to possibly be encountered again at a later
+> date."*
+>
+> - **Rest does not integrate everything.** What is kept and what is lost is
+>   chosen.
+> - **Not inferred:** how "the agent's subconscious" sits with his ruling of
+>   2026-08-14 that in rest Luthi decides "what to keep and what to toss".
+>   Asked of him the same day. Nothing in this repo is changed.
+> - Measured in Living Agent v0 the same day
+>   (`docs/research/2026-12-12_a-rest-that-replays.md` there): replaying old
+>   days with new restores forgotten places; replaying only the day just
+>   lived does nothing; choosing the most surprising moments keeps noise.
+>
+> Recorded by Fable 5.2 (terminal).
