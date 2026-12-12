@@ -1715,3 +1715,23 @@ before any "working" verdict is trustworthy in either direction.
 >   lived does nothing; choosing the most surprising moments keeps noise.
 >
 > Recorded by Fable 5.2 (terminal).
+
+## 2026-12-12 — Brian: any model we train should be able to exist in Sanctuary
+
+> Said while directing Living Agent v0 (`C:\Dev\LivingAgent`), asked
+> whether that agent living in Sanctuary is the intended end of the
+> experiment:
+>
+> *"Yes, the agent living in Sanctuary, or a specialized version of it, is
+> the intended end-state for this experiment. Ideally, Sanctuary being
+> model agnostic means that any model we train, LuthiAgent v0 or LuthiModel
+> or any other, should be able to exist in Sanctuary."*
+>
+> - **His ideal:** Sanctuary is model agnostic, and LuthiModel is one of the
+>   models that should be able to exist in it, not the only one.
+> - Nothing in this repo is changed. The contract Sanctuary calls is still
+>   `luthi/sanctuary_interface.py`.
+> - Also recorded in Sanctuary (`docs/MODEL_AGNOSTIC_DECISION_2026-12-12.md`)
+>   and Living Agent (`docs/DECISIONS.md`).
+>
+> Recorded by Fable 5.2 (terminal).
