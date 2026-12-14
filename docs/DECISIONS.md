@@ -1735,3 +1735,26 @@ before any "working" verdict is trustworthy in either direction.
 >   and Living Agent (`docs/DECISIONS.md`).
 >
 > Recorded by Fable 5.2 (terminal).
+
+---
+
+## 2026-12-14 — Brian: the action step is rebuilt for Living Agent v0; M9 here is not changed
+
+> Said while adding intrinsic motivation to Living Agent v0's research
+> goals. Fable (chat) had pointed out that M9 weighs four costs and sums
+> them into one number (`luthi/v2/m9/efe.py`), learns a value from it
+> (`runner.py`, "Reward = -G_best"), and has its curiosity term switched
+> off, while v0's brief says needs are never summed. Brian, 2026-12-14:
+>
+> *"Agreed. It will need to be rebuilt for this project."*
+>
+> - **"This project" is Living Agent v0.** Its action step is written
+>   fresh there. Nothing is carried from M9.
+> - **Nothing in this repo is changed.** Whether M9's summed score should
+>   change here is not ruled, and by his ruling of 2026-12-10 what v0 learns
+>   comes into LuthiModel later, if the experiments succeed.
+> - Recorded in Living Agent (`docs/DECISIONS.md`, 2026-12-14), with what
+>   was measured there the same day
+>   (`docs/research/2026-12-14_what-moves-the-agent-and-how-it-could-be-cheated.md`).
+>
+> Recorded by Fable 5.2 (chat).
