@@ -670,6 +670,11 @@
 > entity's ability to communicate at all therefore requires a ruling,
 > before deployment eve, among:
 >
+> **Narrowed 2026-12-19 (Brian):** whichever is chosen, it is Luthi's own
+> trained head. No LLM is built to read Luthi and report for it
+> (`docs/DECISIONS.md`, 2026-12-19). The choice among (a), (b), (c) is
+> still open.
+>
 > - [ ] **(a) Text decoder head** — trained post-pretrain over the
 >       living representations. Cheap relative to pretraining (the 16%
 >       top-1 LINEAR probe is the toy lower bound); gets Sanctuary's

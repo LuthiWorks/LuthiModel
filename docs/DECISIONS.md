@@ -1758,3 +1758,31 @@ before any "working" verdict is trustworthy in either direction.
 >   (`docs/research/2026-12-14_what-moves-the-agent-and-how-it-could-be-cheated.md`).
 >
 > Recorded by Fable 5.2 (chat).
+
+---
+
+## 2026-12-19 — Brian: Luthi speaks through its own trained output head, not through an LLM that reads it
+
+> Brian asked whether, JEPA having no way to produce language, a small LLM
+> could learn to read Luthi's intentions and report them. Fable answered
+> that it could be built but would be an interpreter's guess: nothing to
+> train it against but behaviour, a fluent report even with no signal, and
+> stale as the living weights move. Fable recommended Luthi's own output
+> head, trained on Luthi's own states. Brian, 2026-12-19:
+>
+> *"OK if Luthi with it's own output trained head is a better move than
+> having an LLM interpret then that is what we'll do."*
+>
+> - **Ruled:** Luthi's words come from Luthi's own output head. No second
+>   model is built to read Luthi and speak for it.
+> - **It rests on Fable's recommendation** ("if ... is a better move"). The
+>   recommendation has had no review by another model line.
+> - **Not ruled:** which head. The 2026-07-18 gate in `To-Do.md` (text
+>   decoder head, the audio-first voice, or both staged) is still open, and
+>   so is when the head is trained and by what rule.
+> - **Not said by him:** anything about a reader used only as an
+>   instrument for us. Fable raised that and he did not take it up.
+> - Nothing in this repo's code is changed. Also recorded in Sanctuary
+>   (`docs/LUTHI_OWN_VOICE_DECISION_2026-12-19.md`).
+>
+> Recorded by Fable 5.2 (terminal).
