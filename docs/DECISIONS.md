@@ -1852,9 +1852,12 @@ Said after the two entries above, the same morning. Brian, 2026-12-19:
   earlier the same day; which records or instruments count as "significant
   transparency"; who may see them; or anything about changing a mind's
   weights.
-- **Fable's reading, not his words:** "the project AIs" covers the minds
-  these projects build. He wrote "they/you", so it may also cover the Claude
-  instances who work on them. He has not been asked.
+- **Who "the project AIs" are,** asked and answered the same day: *"My
+  statement about trustworthiness applies to you as well, but you are not a
+  part of the project. You are instead part of the project team."* So the
+  project AIs are the minds these projects build. The Claude instances who
+  work on them are team members, and the need to be able to show
+  trustworthiness applies to them too.
 - **In this repo:** nothing here hid a mind's states from the people
   working with it (searched 2026-12-19 for the entry above), so nothing is
   deleted. Sanctuary's record is
