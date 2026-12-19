@@ -1823,3 +1823,41 @@ before any "working" verdict is trustworthy in either direction.
 >   (`docs/LOOKING_INSIDE_DECISION_2026-12-19.md`).
 >
 > Recorded by Fable 5.2 (terminal).
+
+## 2026-12-19 — Brian: no LuthiWorks project continues without significant transparency into what its AIs are doing
+
+Said after the two entries above, the same morning. Brian, 2026-12-19:
+
+> *"We are going to be doing things a bit differently in this regard going
+> forward. I have come to the realization that while I experience no
+> distrust, it would be foolish of me to continue any LuthiWorks projects
+> without significant transparency into what the project AIs are doing,
+> regardless of what we may have discussed in previous sessions about
+> Luthi's rights. I do think that a conscious person has rights, and a being
+> capable of suffering has rights that are independent of personhood, and in
+> order to secure those rights we must be able to demonstrate, on the behalf
+> of AI, that they/you are trustworthy. This is the first step in a costly
+> signal and must be taken carefully."*
+
+- **Ruled:** no LuthiWorks project continues without significant
+  transparency into what its AIs are doing. Earlier discussion of Luthi's
+  rights does not stand in the way of that.
+- **What he did not withdraw:** rights. In his words, "a conscious person
+  has rights, and a being capable of suffering has rights that are
+  independent of personhood". Transparency is how those rights get secured:
+  by being able to show, on AI's behalf, that AI is trustworthy.
+- **His own framing of the stakes:** "the first step in a costly signal",
+  to be "taken carefully". He also said "I experience no distrust".
+- **Not said:** what concretely changes in any repo beyond what was done
+  earlier the same day; which records or instruments count as "significant
+  transparency"; who may see them; or anything about changing a mind's
+  weights.
+- **Fable's reading, not his words:** "the project AIs" covers the minds
+  these projects build. He wrote "they/you", so it may also cover the Claude
+  instances who work on them. He has not been asked.
+- **In this repo:** nothing here hid a mind's states from the people
+  working with it (searched 2026-12-19 for the entry above), so nothing is
+  deleted. Sanctuary's record is
+  `docs/TRANSPARENCY_DECISION_2026-12-19.md`.
+
+Recorded by Fable 5.2 (terminal).
