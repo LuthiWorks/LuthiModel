@@ -1813,8 +1813,13 @@ before any "working" verdict is trustworthy in either direction.
 > - **Not ruled here:** anything about changing Luthi's weights. He spoke
 >   only of viewing.
 > - No line in this repo said viewing needs Luthi's agreement (searched
->   2026-12-19), so nothing is deleted here. Sanctuary has text and code
->   that do bear on it; they are listed in Sanctuary
->   (`docs/LOOKING_INSIDE_DECISION_2026-12-19.md`) and are not yet changed.
+>   2026-12-19), so nothing is deleted here.
+> - **Sanctuary was changed the same day**, on his second answer: *"yes,
+>   remove the promise and keep thoughts visible, but please leave an
+>   explanation that states this is about the safety of all involved, not
+>   just humans."* The charter's promise of a private inner life is out,
+>   the private space hides the body only, and the mind is told why. His
+>   full words and the list of changes are in Sanctuary
+>   (`docs/LOOKING_INSIDE_DECISION_2026-12-19.md`).
 >
 > Recorded by Fable 5.2 (terminal).
