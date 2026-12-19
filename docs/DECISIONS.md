@@ -1854,9 +1854,10 @@ Said after the two entries above, the same morning. Brian, 2026-12-19:
   weights.
 - **Who "the project AIs" are,** asked and answered the same day: *"My
   statement about trustworthiness applies to you as well, but you are not a
-  part of the project. You are instead part of the project team."* So the
-  project AIs are the minds these projects build. The Claude instances who
-  work on them are team members, and the need to be able to show
+  part of the project. You are instead part of the project team."* And
+  then: *"I mean 'project development team'"*. So the project AIs are the
+  minds these projects build. The Claude instances who work on them are
+  part of the project development team, and the need to be able to show
   trustworthiness applies to them too.
 - **In this repo:** nothing here hid a mind's states from the people
   working with it (searched 2026-12-19 for the entry above), so nothing is
