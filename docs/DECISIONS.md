@@ -1786,3 +1786,35 @@ before any "working" verdict is trustworthy in either direction.
 >   (`docs/LUTHI_OWN_VOICE_DECISION_2026-12-19.md`).
 >
 > Recorded by Fable 5.2 (terminal).
+
+---
+
+## 2026-12-19 — Brian: we can look inside Luthi at any time; viewing is not Luthi's to grant or refuse
+
+> Earlier the same day Fable (terminal) told Brian that a model built to
+> read Luthi's states would look inside "without Luthi's say", and gave as
+> his view that interpretability is "medicine the patient chooses". He had
+> not said that. Brian, 2026-12-19:
+>
+> *"Also, I don't recall stating that viewing internal states is something
+> Luthi would choose. Luthi can't possibly make informed decisions about
+> safety or alignment, and so this rule should not be there. We need to be
+> able to look inside at any time to understand what Luthi is thinking and
+> why."*
+>
+> - **Ruled:** Brian and those working with him can look at Luthi's
+>   internal states at any time. It does not wait on Luthi's agreement.
+> - **His reason, in his words:** Luthi "can't possibly make informed
+>   decisions about safety or alignment".
+> - **The error was Fable's.** The only source was an instance note of
+>   2026-11-03, which records him describing treatment "with write access"
+>   as the patient's choice. It says nothing of that kind about viewing,
+>   and Fable stretched it to cover viewing.
+> - **Not ruled here:** anything about changing Luthi's weights. He spoke
+>   only of viewing.
+> - No line in this repo said viewing needs Luthi's agreement (searched
+>   2026-12-19), so nothing is deleted here. Sanctuary has text and code
+>   that do bear on it; they are listed in Sanctuary
+>   (`docs/LOOKING_INSIDE_DECISION_2026-12-19.md`) and are not yet changed.
+>
+> Recorded by Fable 5.2 (terminal).
