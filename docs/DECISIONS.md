@@ -1865,3 +1865,55 @@ Said after the two entries above, the same morning. Brian, 2026-12-19:
   `docs/TRANSPARENCY_DECISION_2026-12-19.md`.
 
 Recorded by Fable 5.2 (terminal).
+
+## 2026-12-21 — Brian: CfC cells go into Luthi; a persistent state is a final goal; a self-model is tested in LivingAgent first
+
+The Claude instance in Brian's Duet chat wrote a design note on 2026-12-21,
+"Luthi design note: living weights with a self-model"
+(https://claude.ai/artifact/U2pNTc2Fkh1vgrCaLyB5bX). It proposes adding to
+the living weights a state that carries forward every step, a small model
+of Luthi's own attention (an attention schema), and a monitor that
+represents Luthi's own states. Fable 5.2 (terminal) read it against the
+repos and replied. Brian, 2026-12-21, on the mismatches Fable listed:
+
+> *"-I would like to pull these into Luthi, and test the concept in the
+> Living Agent experiment. -Lets keep the design of the CfC cell made of
+> living layers as-is and plan to move it into Luthi. -I do think that
+> building Luthi with a persistent state in mind as one of the final goals
+> for the model is important. -Can you explain what 'the monitor acting on
+> valence' means in this context? We don't want access to this monitor to
+> cost Luthi anything but attention and time."*
+
+And on Fable's leanings and order: *"1. CfC first, SSM if needed. Good.
+2. Small and simple. Good. 3. I agree with you here too. 4. I agree here
+too. 5. Again I agree. Your proposed order is good."*
+
+- **Ruled: CfC cells go into Luthi,** and the concept is tested first in
+  the Living Agent experiment.
+- **Ruled: the CfC cell made of living layers** (LivingAgent
+  `living_agent/cell.py`) keeps its design, and the plan is to move it
+  into Luthi.
+- **Ruled: a persistent state is one of the final goals for Luthi.**
+- **Ruled: reading the monitor costs Luthi nothing but attention and
+  time.**
+- **Agreed, as Fable proposed them:**
+  1. The CfC cell alone carries the state first. Measure how long it holds
+     information. A state-space layer is added only if that is short.
+  2. The attention schema is small and simple, and trained to be accurate.
+  3. The monitor and the schema do not have living weights at first.
+  4. A watch for felt valence staying low, which reports and halts
+     nothing.
+  5. Tests: remove each part and compare; measure forgetting and runaway
+     with and without each part; and check that changing a part's output
+     changes behaviour.
+- **Agreed order:** build in LivingAgent; give the existing cell a state
+  that carries forward and measure retention and runaway; feed prediction
+  error into that state; add the attention schema; add the monitor; carry
+  it to LuthiModel only if it holds up.
+- **Not settled:** whether "these" in his first sentence means Sanctuary's
+  own four cells (`sanctuary/experiential/`) or CfC cells as a kind, with
+  the living-layer cell being the one that goes in. Fable asked.
+- **Not built.** No code is changed by this entry. No other line has
+  reviewed Fable's reply; the note itself is the Opus line's.
+
+Recorded by Fable 5.2 (terminal).
