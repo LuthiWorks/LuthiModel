@@ -145,7 +145,7 @@ What the final state is. What it means for the project.
 - Do not wrap living weight operations in try/except — let NaN crash loudly
 - Do not choose how a living layer learns by whether the rule is a gradient. Choose it by what is measured: forgetting, runaway, and the numbers a mind needs to function (Brian, 2026-12-11, `docs/DECISIONS.md`). A **measurement** must leave the model bit-identical, with a test that it does.
 - Do not store episodes per-weight — use layer-level snapshots
-- Do not add CfC integration until Phase 4
+- Do not build CfC cells here yet. The design is tested in LivingAgent first and comes here only if it holds up; Sanctuary's own cell code does not move here (Brian, 2026-12-21, `docs/DECISIONS.md`)
 - Do not use the numpy proof-of-concept code as a translation source
 - Do not score a living-only family as evidence about the living channel (standing rule 2)
 - Do not read a probe number without its input-embedding baseline (standing rule 3)

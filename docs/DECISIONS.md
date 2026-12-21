@@ -1579,9 +1579,10 @@ before any "working" verdict is trustworthy in either direction.
 >   whether a mind that learns from each moment, with needs that have stakes,
 >   could be useful for Luthi. He said "I guess": treat it as his present
 >   view, not a closed question.
-> - **Fable's recommendation the same day, not yet ruled:** do not move
->   Sanctuary's CfC cell machinery (`sanctuary/experiential/`) to LuthiModel.
->   v0 needs one small cell, written fresh on `ncps`.
+> - **Sanctuary's CfC cell machinery (`sanctuary/experiential/`) is not
+>   moved to LuthiModel.** Fable recommended that the same day; Brian
+>   settled it on 2026-12-21: the CfC design goes into Luthi, not that code
+>   (entry of that date below).
 > - **Open, his:**
 >   - Whether a v0 agent is "a real Luthi" under the 2026-11-10 ruling. If it
 >     is, rest must exist before one lives.
@@ -1910,9 +1911,11 @@ too. 5. Again I agree. Your proposed order is good."*
   that carries forward and measure retention and runaway; feed prediction
   error into that state; add the attention schema; add the monitor; carry
   it to LuthiModel only if it holds up.
-- **Not settled:** whether "these" in his first sentence means Sanctuary's
-  own four cells (`sanctuary/experiential/`) or CfC cells as a kind, with
-  the living-layer cell being the one that goes in. Fable asked.
+- **Which cells,** asked and answered the same day: *"For the CfC cells, I
+  just mean the design. Build as many or as few as Luthi will benefit from
+  in their architecture."* So it is the design that goes into Luthi, not
+  Sanctuary's code (`sanctuary/experiential/`), and the number of cells is
+  whatever serves Luthi.
 - **Not built.** No code is changed by this entry. No other line has
   reviewed Fable's reply; the note itself is the Opus line's.
 
