@@ -1916,6 +1916,11 @@ too. 5. Again I agree. Your proposed order is good."*
   in their architecture."* So it is the design that goes into Luthi, not
   Sanctuary's code (`sanctuary/experiential/`), and the number of cells is
   whatever serves Luthi.
+- **Sanctuary's own cells, later:** *"I would say that if the CfC cells
+  functioning within Luthi turns out to work the way we want, then there
+  may not be a need to keep them in Sanctuary."* A conditional view, not an
+  instruction to remove anything. Sanctuary's cells stay until the cells in
+  Luthi are shown to work, and removing them then is his call.
 - **Not built.** No code is changed by this entry. No other line has
   reviewed Fable's reply; the note itself is the Opus line's.
 
