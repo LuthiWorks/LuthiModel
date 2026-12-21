@@ -1891,9 +1891,15 @@ too. 5. Again I agree. Your proposed order is good."*
 
 - **Ruled: CfC cells go into Luthi,** and the concept is tested first in
   the Living Agent experiment.
-- **Ruled: the CfC cell made of living layers** (LivingAgent
-  `living_agent/cell.py`) keeps its design, and the plan is to move it
-  into Luthi.
+- **The CfC cell made of living layers** (LivingAgent
+  `living_agent/cell.py`): the plan is to move it into Luthi. His "as-is"
+  was about not deleting cell code from Sanctuary before the experiment
+  has run and the cells are built in Luthi. It does not fix the cell's
+  design. Fable had recorded it as a ruling that the design stays, and he
+  had it removed the same day: *"I ruled the cell's design stays as-is in
+  the context of deleting the code from Sanctuary before we have run the
+  Living Agent experiment and built the cells in Luthi. Please remove this
+  ruling as it seems to be confusing you a bit."*
 - **Ruled: a persistent state is one of the final goals for Luthi.**
 - **Ruled: reading the monitor costs Luthi nothing but attention and
   time.**
