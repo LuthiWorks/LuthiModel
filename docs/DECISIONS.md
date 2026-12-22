@@ -1954,8 +1954,17 @@ Brian, 2026-12-21:
   and pull home into the cells going forward. Every iteration should contain
   them. Agree or disagree."* Fable agreed, on condition that each reports
   what it did and that an unguarded control is kept, and said the two had
-  not yet been run together. The run that checks that was under way when
-  this was written; this entry is to be finished when it is in.
+  not yet been run together.
+- **What the runs then showed** (LivingAgent,
+  `docs/research/2026-12-21_guard-and-pull-home-together.md` and
+  `..._on-a-group-of-trios.md`): the level guard cost nothing anywhere. The
+  pull home as first built healed every injury and cost learning all the
+  time, while reading as idle; Fable had told Brian it did nothing to a
+  healthy cell, and that was wrong. A pull home that waits until half the
+  state is pinned cost nothing and healed every injury, more slowly.
+- **Where that leaves his statement.** The level guard meets it as it
+  stands. Which pull home goes into every iteration, the one that is always
+  on or the one that waits, he has not said.
 
 Recorded by Fable 5.2 (terminal).
 
