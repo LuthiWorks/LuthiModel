@@ -1931,3 +1931,30 @@ too. 5. Again I agree. Your proposed order is good."*
   reviewed Fable's reply; the note itself is the Opus line's.
 
 Recorded by Fable 5.2 (terminal).
+
+## 2026-12-21 — Brian: stable before accurate, when choosing how cells are arranged
+
+Fable had measured two arrangements of a static cell leading learners
+(`docs/research/2026-12-21_crediting-through-time.md` in LivingAgent): a
+pair, which answered most, and a trio, which leant safer against a runaway.
+Brian, 2026-12-21:
+
+> "On pair vs trio, I think safer is better than higher accuracy in this
+> instance, honestly. We can probably improve on accuracy as we interate
+> but only if things are stable."
+
+- **What it settles.** Between arrangements of cells, the one that stays
+  stable is preferred over the one that answers more. "In this instance" is
+  his: it is said of this choice, and is not written here as a rule for
+  every later one.
+- **What it does not settle.** That the trio is in fact the safer. That
+  rests on 16 lives with no runaway against 2 of 16 for the pair, which
+  Fable called a lean and not a finding.
+- **Said the same day, not yet a ruling.** *"I think we just build the guard
+  and pull home into the cells going forward. Every iteration should contain
+  them. Agree or disagree."* Fable agreed, on condition that each reports
+  what it did and that an unguarded control is kept, and said the two had
+  not yet been run together. The run that checks that was under way when
+  this was written; this entry is to be finished when it is in.
+
+Recorded by Fable 5.2 (terminal).
