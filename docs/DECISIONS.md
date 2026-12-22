@@ -1958,3 +1958,29 @@ Brian, 2026-12-21:
   this was written; this entry is to be finished when it is in.
 
 Recorded by Fable 5.2 (terminal).
+
+## 2026-12-21 — Brian: every test uses the group of trios from here on
+
+Until this point every test of the rule that credits through time, of the
+guards and of the injury had been one pair or one trio living alone. The one
+run of six trios together used the earlier rule and no guards. Brian,
+2026-12-21, after asking which it was:
+
+> "Every test uses the array or group of trios going forward please."
+
+- **What it settles.** A test of cells in LivingAgent is run on a group of
+  trios, not on a single pair, trio or cell alone.
+- **Which trio,** in his words a moment later: *"trio = 1 static and 2
+  learners."*
+- **How many** he did not say in those sentences. Earlier the same day he
+  asked for "half a dozen trios with 2 learners and 1 static", so six is
+  what Fable builds unless he says otherwise. How the static cell and the
+  learners read each other he did not say either; Fable uses the static
+  cell leading, which did best alone.
+- **Fable's addition, not his.** A single trio is run beside the group as a
+  control, because a larger state holds more as born and that has to be
+  told apart from what a group does. He has not ruled on this.
+- **Cost.** A group of six trios with the error carried 8 moments back takes
+  about 25 minutes a life on this machine as the probes are written.
+
+Recorded by Fable 5.2 (terminal).
