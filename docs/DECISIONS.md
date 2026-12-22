@@ -1993,3 +1993,15 @@ run of six trios together used the earlier rule and no guards. Brian,
   about 25 minutes a life on this machine as the probes are written.
 
 Recorded by Fable 5.2 (terminal).
+
+## 2026-12-22 — Brian: the cells' job is to perceive the passage of time
+
+Brian, 2026-12-22, when asked what Luthi's cells are for and what they should be trying to get right each moment:
+
+> "But their job is to percieve the passage of time. How much training is there really for this?"
+
+Recorded by Fable 5.2 (terminal). What follows is Fable's, not Brian's:
+
+- Most of the 2026-12-21 runs asked a group to give back what came in some moments ago. That was Fable's choice of exercise for measuring whether a state holds anything. It is not the cells' job. Only the "time added up" lives asked about time.
+- Not yet measured: how much of the passage of time a group perceives at birth, with nothing learned, and how much learning adds.
+- He has not said this is their only job. The day before he wrote: "I am seeing the potential for these cells to learn to do more things, perhaps even reason."
